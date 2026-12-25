@@ -1,0 +1,1 @@
+// Linear Search: Given an integer array and target, return the smallest 0-based index where the target appears, or -1 if absent. Examples: [2, 3, 4, 5, 3], target 3 -> 1; [2, -4, 4, 0, 10], target 6 -> -1.

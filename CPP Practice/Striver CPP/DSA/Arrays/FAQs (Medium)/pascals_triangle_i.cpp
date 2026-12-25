@@ -1,0 +1,1 @@
+// Pascal's Triangle I: Given integers r and c, return the value at row r and column c (1-indexed) of Pascal's triangle. The first row is [1]; each row starts and ends with 1, and each interior value is the sum of the two values above it. Examples: r = 4, c = 2 -> 3; r = 5, c = 3 -> 6.

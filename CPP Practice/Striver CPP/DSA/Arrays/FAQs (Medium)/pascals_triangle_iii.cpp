@@ -1,0 +1,1 @@
+// Pascal's Triangle III: Given n, return the first n rows of Pascal's triangle. The first row is [1]; each row has one more element than the previous row, with interior values equal to the sum of the two values above. Examples: n = 4 -> [[1], [1, 1], [1, 2, 1], [1, 3, 3, 1]]; n = 5 -> [[1], [1, 1], [1, 2, 1], [1, 3, 3, 1], [1, 4, 6, 4, 1]].

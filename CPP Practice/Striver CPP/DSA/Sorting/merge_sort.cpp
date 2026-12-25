@@ -1,0 +1,1 @@
+// Merge Sorting: Given an integer array, sort it in non-decreasing order using merge sort and return it. Examples: [7, 4, 1, 5, 3] -> [1, 3, 4, 5, 7]; [5, 4, 4, 1, 1] -> [1, 1, 4, 4, 5].

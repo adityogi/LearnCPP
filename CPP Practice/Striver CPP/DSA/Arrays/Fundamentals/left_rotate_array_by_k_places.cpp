@@ -1,0 +1,1 @@
+// Left Rotate Array by K Places: Given an integer array and non-negative k, rotate the array left by k steps. Examples: [1, 2, 3, 4, 5, 6], k = 2 -> [3, 4, 5, 6, 1, 2]; [3, 4, 1, 5, 3, -5], k = 8 -> [1, 5, 3, -5, 3, 4].

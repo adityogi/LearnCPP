@@ -1,0 +1,1 @@
+// Left Rotate Array by One: Given an integer array, rotate it left by one in place. Examples: [1, 2, 3, 4, 5] -> [2, 3, 4, 5, 1]; [-1, 0, 3, 6] -> [0, 3, 6, -1].

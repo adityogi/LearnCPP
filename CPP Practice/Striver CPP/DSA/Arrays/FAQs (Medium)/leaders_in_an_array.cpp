@@ -1,0 +1,1 @@
+// Leaders in an Array: Given an integer array, return its leaders in their original order. A leader is strictly greater than every element to its right; the rightmost element is always a leader. Examples: [1, 2, 5, 3, 1, 2] -> [5, 3, 2]; [-3, 4, 5, 1, -4, -5] -> [5, 1, -4, -5].

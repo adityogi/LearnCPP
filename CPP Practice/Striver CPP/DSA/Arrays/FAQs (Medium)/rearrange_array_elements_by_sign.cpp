@@ -1,0 +1,1 @@
+// Rearrange Array Elements by Sign: Given an even-length array with equal numbers of positive and negative integers, rearrange it to alternate signs starting with positive, preserving the relative order within each sign. Examples: [2, 4, 5, -1, -3, -4] -> [2, -1, 4, -3, 5, -4]; [1, -1, -3, -4, 2, 3] -> [1, -1, 2, -3, 3, -4].

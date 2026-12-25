@@ -1,0 +1,1 @@
+// Maximum Consecutive Ones: Given a binary array, return the length of its longest run of consecutive 1s. Examples: [1, 1, 0, 0, 1, 1, 1, 0] -> 3; [0, 0, 0, 0, 0, 0, 0, 0] -> 0.

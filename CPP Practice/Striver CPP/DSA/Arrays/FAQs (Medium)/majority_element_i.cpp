@@ -1,0 +1,1 @@
+// Majority Element I: Given an array of size n with a guaranteed majority element, return the value appearing more than n/2 times. Examples: [7, 0, 0, 1, 7, 7, 2, 7, 7] -> 7; [1, 1, 1, 2, 1, 2] -> 1.

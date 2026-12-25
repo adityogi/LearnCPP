@@ -1,0 +1,1 @@
+// Pascal's Triangle II: Given an integer r, return all values in row r (1-indexed) of Pascal's triangle in order. The first row is [1], and each subsequent row has one more element; interior values are sums of the two values above. Examples: r = 4 -> [1, 3, 3, 1]; r = 5 -> [1, 4, 6, 4, 1].
