@@ -19,3 +19,17 @@ Output: 5050
 
 Explanation: The sum of all integers from 1 to 100 is 5050.
 */
+#include <iostream>
+using namespace std;
+
+int sumTillN(int N) {
+    if (N == 0) {
+        return 0;
+    }
+    return N + sumTillN(N - 1);
+}
+
+int main() {
+    cout << sumTillN(100);
+    return 0;
+}

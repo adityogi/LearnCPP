@@ -21,3 +21,19 @@ Output: 1
 
 Explanation: 1! = 1.
 */
+#include <iostream>
+using namespace std;
+
+long long factorial(int N) {
+    if (N == 0) {
+        return 1;
+    } else if (N == 1) {
+        return 1;
+    }
+    return N * factorial(N-1);
+}
+
+int main() {
+    cout << factorial(5) << endl;
+    return 0;
+}
